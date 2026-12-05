@@ -1,0 +1,357 @@
+/* ============================================================================
+   SEVASTOPOL LINK // SEEGSON APOLLO MAINFRAME v2.0 (CRT SCANLINE EDITION)
+   Palette:
+     CRT Void:        #0B0F0E
+     Scanline Dark:   #0E1412
+     Scanline Light:  #121A17
+     Seegson Mint:    #92C9B1
+     Cream Phosphor:  #E6ECE8
+     Seegson Orange:  #E06D3B
+     Heavy Wireframe: #3B594E
+   ============================================================================ */
+
+* {
+    font-family: "Consolas", "Courier New", monospace;
+    font-size: 10pt;
+    font-weight: bold;
+    border-radius: 0px;
+    outline: none;
+}
+
+/* Base CRT Screen */
+QMainWindow, QDialog, QWidget {
+    background-color: #0B0F0E;
+    color: #92C9B1;
+    selection-background-color: #92C9B1;
+    selection-color: #0B0F0E;
+}
+
+QFrame {
+    border-color: #3B594E;
+}
+
+/* Top Menu Bar - Seegson System Header */
+QMenuBar {
+    background-color: #131B18;
+    color: #92C9B1;
+    border-bottom: 2px solid #3B594E;
+    padding: 3px;
+}
+
+QMenuBar::item {
+    background-color: transparent;
+    padding: 4px 12px;
+    text-transform: uppercase;
+}
+
+QMenuBar::item:selected, QMenuBar::item:pressed {
+    background-color: #E06D3B;
+    color: #0B0F0E;
+}
+
+QMenu {
+    background-color: #0E1412;
+    color: #92C9B1;
+    border: 2px solid #92C9B1;
+    padding: 3px;
+}
+
+QMenu::item {
+    padding: 5px 26px 5px 12px;
+    text-transform: uppercase;
+}
+
+QMenu::item:selected {
+    background-color: #92C9B1;
+    color: #0B0F0E;
+}
+
+QMenu::separator {
+    height: 2px;
+    background: #3B594E;
+    margin: 4px 6px;
+}
+
+/* Toolbars & Command Keys */
+QToolBar {
+    background-color: #0F1614;
+    border-bottom: 2px solid #3B594E;
+    spacing: 5px;
+    padding: 4px;
+}
+
+QToolButton {
+    background-color: #131C19;
+    color: #92C9B1;
+    border: 1px solid #3B594E;
+    padding: 5px 7px;
+}
+
+QToolButton:hover {
+    border: 1px solid #E06D3B;
+    color: #E6ECE8;
+    background-color: #1D2925;
+}
+
+QToolButton:pressed, QToolButton:checked {
+    background-color: #E06D3B;
+    color: #0B0F0E;
+    border: 1px solid #E6ECE8;
+}
+
+/* Main Data Grids with Horizontal CRT Scanline Effect */
+QTreeView, QListView, QTableView {
+    background-color: qlineargradient(
+        x1: 0, y1: 0, x2: 0, y2: 1,
+        stop: 0.00 #0C110F,
+        stop: 0.50 #0C110F,
+        stop: 0.51 #111815,
+        stop: 1.00 #111815
+    );
+    alternate-background-color: #0F1614;
+    color: #92C9B1;
+    gridline-color: #1E2E28;
+    border: 2px solid #3B594E;
+    selection-background-color: #92C9B1;
+    selection-color: #0B0F0E;
+}
+
+QTreeView::item, QListView::item, QTableView::item {
+    padding: 5px 6px;
+    border-bottom: 1px solid #15211D;
+}
+
+QTreeView::item:hover, QListView::item:hover {
+    background-color: #1A2622;
+    color: #E6ECE8;
+}
+
+/* Signature Sevastopol Inverted Cursor Block */
+QTreeView::item:selected, QListView::item:selected, QTableView::item:selected {
+    background-color: #92C9B1;
+    color: #0B0F0E;
+    border-top: 1px solid #E6ECE8;
+    border-bottom: 1px solid #E6ECE8;
+}
+
+/* Column Headers - Seegson Industrial Coral-Orange */
+QHeaderView::section {
+    background-color: #16201D;
+    color: #E06D3B;
+    border: 1px solid #3B594E;
+    border-bottom: 2px solid #E06D3B;
+    padding: 5px 6px;
+    text-transform: uppercase;
+}
+
+QHeaderView::section:hover {
+    background-color: #202E2A;
+    color: #E6ECE8;
+}
+
+/* Blocky Telemetry Progress Bars */
+QProgressBar {
+    background-color: #0B0F0E;
+    color: #E6ECE8;
+    border: 1px solid #92C9B1;
+    text-align: center;
+    height: 16px;
+}
+
+QProgressBar::chunk {
+    background-color: #3E6657;
+    border-right: 2px solid #E06D3B;
+}
+
+/* Bottom Sub-Terminal Tabs */
+QTabWidget::pane {
+    border: 2px solid #3B594E;
+    background-color: #0D1311;
+    top: -2px;
+}
+
+QTabBar::tab {
+    background-color: #121A17;
+    color: #6B9986;
+    border: 1px solid #3B594E;
+    padding: 6px 15px;
+    margin-right: 2px;
+    text-transform: uppercase;
+}
+
+QTabBar::tab:hover {
+    color: #E6ECE8;
+    border-color: #E06D3B;
+}
+
+QTabBar::tab:selected {
+    background-color: #E06D3B;
+    color: #0B0F0E;
+    border: 1px solid #E06D3B;
+}
+
+/* Tactile Terminal Push Buttons */
+QPushButton {
+    background-color: #131C19;
+    color: #92C9B1;
+    border: 2px solid #3B594E;
+    padding: 5px 14px;
+    text-transform: uppercase;
+}
+
+QPushButton:hover {
+    background-color: #1D2B26;
+    color: #E6ECE8;
+    border: 2px solid #92C9B1;
+}
+
+QPushButton:pressed {
+    background-color: #92C9B1;
+    color: #0B0F0E;
+}
+
+QPushButton:disabled {
+    background-color: #0D1210;
+    color: #324A41;
+    border: 1px solid #1E2E28;
+}
+
+/* Command Inputs & Filter Fields */
+QLineEdit, QTextEdit, QPlainTextEdit, QSpinBox, QDoubleSpinBox, QComboBox {
+    background-color: #0E1412;
+    color: #E6ECE8;
+    border: 1px solid #3B594E;
+    padding: 4px 6px;
+}
+
+QLineEdit:focus, QTextEdit:focus, QPlainTextEdit:focus,
+QSpinBox:focus, QDoubleSpinBox:focus, QComboBox:focus {
+    border: 2px solid #E06D3B;
+    color: #E6ECE8;
+}
+
+QComboBox::drop-down {
+    border-left: 1px solid #3B594E;
+    width: 20px;
+}
+
+QComboBox::down-arrow {
+    image: url(:/icons/chevron-down.svg);
+    width: 12px;
+    height: 12px;
+}
+
+QComboBox QAbstractItemView {
+    background-color: #0E1412;
+    color: #92C9B1;
+    border: 2px solid #92C9B1;
+    selection-background-color: #92C9B1;
+    selection-color: #0B0F0E;
+}
+
+/* Checkboxes & Radio Indicators */
+QCheckBox, QRadioButton {
+    spacing: 6px;
+    color: #92C9B1;
+}
+
+QCheckBox::indicator {
+    width: 14px;
+    height: 14px;
+}
+
+QCheckBox::indicator:unchecked {
+    image: url(:/icons/checkbox-unchecked.svg);
+}
+
+QCheckBox::indicator:checked {
+    image: url(:/icons/checkbox-checked.svg);
+}
+
+QCheckBox::indicator:indeterminate {
+    image: url(:/icons/checkbox-indeterminate.svg);
+}
+
+/* Settings Group Boxes */
+QGroupBox {
+    border: 2px solid #3B594E;
+    margin-top: 12px;
+    padding-top: 8px;
+    color: #E06D3B;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top left;
+    left: 8px;
+    padding: 0 5px;
+    background-color: #0B0F0E;
+    color: #E06D3B;
+    text-transform: uppercase;
+}
+
+/* Heavy Structural Splitters */
+QSplitter::handle {
+    background-color: #3B594E;
+}
+
+QSplitter::handle:hover {
+    background-color: #E06D3B;
+}
+
+/* Industrial Scrollbars */
+QScrollBar:vertical {
+    background-color: #0B0F0E;
+    width: 14px;
+    border: 1px solid #3B594E;
+}
+
+QScrollBar::handle:vertical {
+    background-color: #3B594E;
+    min-height: 24px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background-color: #92C9B1;
+}
+
+QScrollBar:horizontal {
+    background-color: #0B0F0E;
+    height: 14px;
+    border: 1px solid #3B594E;
+}
+
+QScrollBar::handle:horizontal {
+    background-color: #3B594E;
+    min-width: 24px;
+}
+
+QScrollBar::handle:horizontal:hover {
+    background-color: #92C9B1;
+}
+
+QScrollBar::add-line, QScrollBar::sub-line {
+    background: none;
+    border: none;
+    height: 0px;
+    width: 0px;
+}
+
+/* Bottom Status Bar & Warning Tooltips */
+QStatusBar {
+    background-color: #131B18;
+    color: #E06D3B;
+    border-top: 2px solid #3B594E;
+}
+
+QStatusBar::item {
+    border-right: 1px solid #3B594E;
+    padding: 0 6px;
+}
+
+QToolTip {
+    background-color: #0B0F0E;
+    color: #E6ECE8;
+    border: 2px solid #E06D3B;
+    padding: 4px;
+}

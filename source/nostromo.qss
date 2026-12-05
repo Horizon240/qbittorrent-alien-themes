@@ -1,0 +1,357 @@
+/* ============================================================================
+   USCSS NOSTROMO // MU-TH-UR 6000 GREEN MAINFRAME v2.0 (CRT SCANLINE EDITION)
+   Palette:
+     CRT Void:         #040704
+     Scanline Dark:    #060B06
+     Scanline Light:   #0B140B
+     Phosphor Green:   #5CFF5C
+     Hot Mint-White:   #B8FFB8
+     Warning Amber:    #FFB000
+     Heavy Wireframe:  #1F521F
+   ============================================================================ */
+
+* {
+    font-family: "Consolas", "Courier New", monospace;
+    font-size: 10pt;
+    font-weight: bold;
+    border-radius: 0px;
+    outline: none;
+}
+
+/* Base CRT Screen */
+QMainWindow, QDialog, QWidget {
+    background-color: #040704;
+    color: #5CFF5C;
+    selection-background-color: #164716;
+    selection-color: #FFB000;
+}
+
+QFrame {
+    border-color: #1F521F;
+}
+
+/* Top Menu Bar - MU-TH-UR 6000 System Header */
+QMenuBar {
+    background-color: #081008;
+    color: #5CFF5C;
+    border-bottom: 2px solid #1F521F;
+    padding: 3px;
+}
+
+QMenuBar::item {
+    background-color: transparent;
+    padding: 4px 12px;
+    text-transform: uppercase;
+}
+
+QMenuBar::item:selected, QMenuBar::item:pressed {
+    background-color: #5CFF5C;
+    color: #040704;
+}
+
+QMenu {
+    background-color: #070D07;
+    color: #5CFF5C;
+    border: 2px solid #5CFF5C;
+    padding: 3px;
+}
+
+QMenu::item {
+    padding: 5px 26px 5px 12px;
+    text-transform: uppercase;
+}
+
+QMenu::item:selected {
+    background-color: #5CFF5C;
+    color: #040704;
+}
+
+QMenu::separator {
+    height: 2px;
+    background: #1F521F;
+    margin: 4px 6px;
+}
+
+/* Toolbars & Tactile Console Keys */
+QToolBar {
+    background-color: #070E07;
+    border-bottom: 2px solid #1F521F;
+    spacing: 5px;
+    padding: 4px;
+}
+
+QToolButton {
+    background-color: #0A140A;
+    color: #5CFF5C;
+    border: 1px solid #1F521F;
+    padding: 5px 7px;
+}
+
+QToolButton:hover {
+    border: 1px solid #FFB000;
+    color: #FFB000;
+    background-color: #122412;
+}
+
+QToolButton:pressed, QToolButton:checked {
+    background-color: #5CFF5C;
+    color: #040704;
+    border: 1px solid #B8FFB8;
+}
+
+/* Main Data Grids with Horizontal Phosphor CRT Scanlines */
+QTreeView, QListView, QTableView {
+    background-color: qlineargradient(
+        x1: 0, y1: 0, x2: 0, y2: 1,
+        stop: 0.00 #050905,
+        stop: 0.50 #050905,
+        stop: 0.51 #0A120A,
+        stop: 1.00 #0A120A
+    );
+    alternate-background-color: #081008;
+    color: #5CFF5C;
+    gridline-color: #143614;
+    border: 2px solid #1F521F;
+    selection-background-color: #164716;
+    selection-color: #FFB000;
+}
+
+QTreeView::item, QListView::item, QTableView::item {
+    padding: 5px 6px;
+    border-bottom: 1px solid #0E240E;
+}
+
+QTreeView::item:hover, QListView::item:hover {
+    background-color: #112911;
+    color: #B8FFB8;
+}
+
+/* Framed Backlit Phosphor Selection Bar */
+QTreeView::item:selected, QListView::item:selected, QTableView::item:selected {
+    background-color: #164716;
+    color: #FFB000;
+    border-top: 1px solid #5CFF5C;
+    border-bottom: 1px solid #5CFF5C;
+}
+
+/* Column Headers - Amber Telemetry with Double Underline */
+QHeaderView::section {
+    background-color: #0C1A0C;
+    color: #FFB000;
+    border: 1px solid #1F521F;
+    border-bottom: 2px solid #FFB000;
+    padding: 5px 6px;
+    text-transform: uppercase;
+}
+
+QHeaderView::section:hover {
+    background-color: #142B14;
+    color: #B8FFB8;
+}
+
+/* Blocky Telemetry Progress Bars */
+QProgressBar {
+    background-color: #040704;
+    color: #B8FFB8;
+    border: 1px solid #5CFF5C;
+    text-align: center;
+    height: 16px;
+}
+
+QProgressBar::chunk {
+    background-color: #1F6E1F;
+    border-right: 2px solid #FFB000;
+}
+
+/* Bottom Sub-Terminal Tabs */
+QTabWidget::pane {
+    border: 2px solid #1F521F;
+    background-color: #060B06;
+    top: -2px;
+}
+
+QTabBar::tab {
+    background-color: #091209;
+    color: #3DB83D;
+    border: 1px solid #1F521F;
+    padding: 6px 15px;
+    margin-right: 2px;
+    text-transform: uppercase;
+}
+
+QTabBar::tab:hover {
+    color: #FFB000;
+    border-color: #FFB000;
+}
+
+QTabBar::tab:selected {
+    background-color: #5CFF5C;
+    color: #040704;
+    border: 1px solid #B8FFB8;
+}
+
+/* Tactile Terminal Push Buttons */
+QPushButton {
+    background-color: #0A140A;
+    color: #5CFF5C;
+    border: 2px solid #1F521F;
+    padding: 5px 14px;
+    text-transform: uppercase;
+}
+
+QPushButton:hover {
+    background-color: #142B14;
+    color: #FFB000;
+    border: 2px solid #5CFF5C;
+}
+
+QPushButton:pressed {
+    background-color: #5CFF5C;
+    color: #040704;
+}
+
+QPushButton:disabled {
+    background-color: #060A06;
+    color: #1C421C;
+    border: 1px solid #122912;
+}
+
+/* Command Inputs & Filter Fields */
+QLineEdit, QTextEdit, QPlainTextEdit, QSpinBox, QDoubleSpinBox, QComboBox {
+    background-color: #070D07;
+    color: #B8FFB8;
+    border: 1px solid #1F521F;
+    padding: 4px 6px;
+}
+
+QLineEdit:focus, QTextEdit:focus, QPlainTextEdit:focus,
+QSpinBox:focus, QDoubleSpinBox:focus, QComboBox:focus {
+    border: 2px solid #FFB000;
+    color: #B8FFB8;
+}
+
+QComboBox::drop-down {
+    border-left: 1px solid #1F521F;
+    width: 20px;
+}
+
+QComboBox::down-arrow {
+    image: url(:/icons/chevron-down.svg);
+    width: 12px;
+    height: 12px;
+}
+
+QComboBox QAbstractItemView {
+    background-color: #070D07;
+    color: #5CFF5C;
+    border: 2px solid #5CFF5C;
+    selection-background-color: #164716;
+    selection-color: #FFB000;
+}
+
+/* Checkboxes & Radio Indicators */
+QCheckBox, QRadioButton {
+    spacing: 6px;
+    color: #5CFF5C;
+}
+
+QCheckBox::indicator {
+    width: 14px;
+    height: 14px;
+}
+
+QCheckBox::indicator:unchecked {
+    image: url(:/icons/checkbox-unchecked.svg);
+}
+
+QCheckBox::indicator:checked {
+    image: url(:/icons/checkbox-checked.svg);
+}
+
+QCheckBox::indicator:indeterminate {
+    image: url(:/icons/checkbox-indeterminate.svg);
+}
+
+/* Settings Group Boxes */
+QGroupBox {
+    border: 2px solid #1F521F;
+    margin-top: 12px;
+    padding-top: 8px;
+    color: #FFB000;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top left;
+    left: 8px;
+    padding: 0 5px;
+    background-color: #040704;
+    color: #FFB000;
+    text-transform: uppercase;
+}
+
+/* Heavy Structural Splitters */
+QSplitter::handle {
+    background-color: #1F521F;
+}
+
+QSplitter::handle:hover {
+    background-color: #FFB000;
+}
+
+/* Industrial Scrollbars */
+QScrollBar:vertical {
+    background-color: #040704;
+    width: 14px;
+    border: 1px solid #1F521F;
+}
+
+QScrollBar::handle:vertical {
+    background-color: #1F521F;
+    min-height: 24px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background-color: #5CFF5C;
+}
+
+QScrollBar:horizontal {
+    background-color: #040704;
+    height: 14px;
+    border: 1px solid #1F521F;
+}
+
+QScrollBar::handle:horizontal {
+    background-color: #1F521F;
+    min-width: 24px;
+}
+
+QScrollBar::handle:horizontal:hover {
+    background-color: #5CFF5C;
+}
+
+QScrollBar::add-line, QScrollBar::sub-line {
+    background: none;
+    border: none;
+    height: 0px;
+    width: 0px;
+}
+
+/* Bottom Status Bar & Telemetry Tooltips */
+QStatusBar {
+    background-color: #081008;
+    color: #FFB000;
+    border-top: 2px solid #1F521F;
+}
+
+QStatusBar::item {
+    border-right: 1px solid #1F521F;
+    padding: 0 6px;
+}
+
+QToolTip {
+    background-color: #040704;
+    color: #B8FFB8;
+    border: 2px solid #FFB000;
+    padding: 4px;
+}
