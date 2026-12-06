@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="260" viewBox="0 0 600 190">
+  <g fill="none" stroke="#FFB000" stroke-opacity="0.22" stroke-width="2">
+    <path d="M 24 10 L 576 10 L 590 24 L 590 166 L 576 180 L 24 180 L 10 166 L 10 24 Z"/>
+    <line x1="20" y1="128" x2="580" y2="128" stroke-dasharray="6 4"/>
+    <polygon points="210,36 248,36 276,92 300,48 324,92 352,36 390,36 342,112 318,112 300,78 282,112 258,112"/>
+    <polygon points="184,46 202,46 234,100 216,100"/>
+    <polygon points="416,46 398,46 366,100 384,100"/>
+  </g>
+  <g fill="#FFB000" fill-opacity="0.25" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">
+    <text x="300" y="150" font-size="18" font-weight="bold" letter-spacing="6">USCSS NOSTROMO</text>
+    <text x="300" y="169" font-size="11" letter-spacing="4">EMERGENCY OVERRIDE // REG 180924609</text>
+  </g>
+</svg>

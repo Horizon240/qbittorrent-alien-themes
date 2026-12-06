@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="260" viewBox="0 0 600 190">
+  <g fill="none" stroke="#92C9B1" stroke-opacity="0.22" stroke-width="2.5">
+    <rect x="14" y="12" width="572" height="166"/>
+    <line x1="24" y1="126" x2="576" y2="126"/>
+    <polygon points="270,32 336,32 326,50 282,50 276,64 330,64 316,108 254,108 264,90 306,90 312,78 258,78"/>
+  </g>
+  <g fill="#92C9B1" fill-opacity="0.25" font-family="Consolas, 'Courier New', monospace" text-anchor="middle">
+    <text x="300" y="149" font-size="18" font-weight="bold" letter-spacing="6">SEVASTOPOL LINK</text>
+    <text x="300" y="168" font-size="11" letter-spacing="4">SEEGSON APOLLO CORE // WORKING JOE OS</text>
+  </g>
+</svg>

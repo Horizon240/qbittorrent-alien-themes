@@ -31,5 +31,8 @@
     <file alias="icons/torrent-creator.svg">icons/torrent-creator.svg</file>
     <file alias="icons/torrent-start.svg">icons/torrent-start.svg</file>
     <file alias="icons/torrent-stop.svg">icons/torrent-stop.svg</file>
+    <file alias="icons/nostromo-watermark.svg">icons/nostromo-watermark.svg</file>
+    <file alias="icons/nostromo-amber-watermark.svg">icons/nostromo-amber-watermark.svg</file>
+    <file alias="icons/sevastopol-watermark.svg">icons/sevastopol-watermark.svg</file>
   </qresource>
 </RCC>

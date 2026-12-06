@@ -355,3 +355,10 @@ QToolTip {
     border: 2px solid #E06D3B;
     padding: 4px;
 }
+
+/* Centered Terminal Watermark */
+TransferListWidget {
+    background-image: url(:/icons/sevastopol-watermark.svg);
+    background-repeat: no-repeat;
+    background-position: center 72%;
+}
